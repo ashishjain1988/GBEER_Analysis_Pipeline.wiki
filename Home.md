@@ -23,11 +23,11 @@
 
 **Run the GBEER tool:**
 
-Run GBEER tool by using the following command: “”
+We run the GBEER tool by using the following command: **“./gbeer_standalone.py -i /home/jain/gene_block_names_and_genes.txt -G /home/jain/family_genome_folder/ -f /home/jain/test/filter.txt -o /home/jain/test/Run -q”**
 
 **Calculate Conservation Score:**
 
-1. To calculate the conservation score we used the **“conservation_score_calculation.py”** python script. This script takes the output folder path of GBEER and a threshold as its arguments. The threshold is the minimum number of species in which the operon should be present to consider it for study. This is used to filter out the operons with low coverage in output.  The sample command is **“./conservation_score_calculation.py /home/jain//Proteobacteria/Run/ 30”**. This gives us the conservedOperonsSorted.txt file which consists of the conservation score of operons in a tab delimited format.
+1. To calculate the conservation score we used the **“conservation_score_calculation.py”** python script. This script takes the output folder path of GBEER and a threshold as its arguments. The threshold is the minimum number of species in which the operon should be present to consider it for study. This is used to filter out the operons with low coverage in output.  The sample command is **“./conservation_score_calculation.py /home/jain/Proteobacteria/Run/ 30”**. This gives us the conservedOperonsSorted.txt file which consists of the conservation score of operons in a tab delimited format.
 
 
 Note:
